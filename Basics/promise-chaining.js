@@ -1,24 +1,23 @@
 
  /** 
- * 
+ 
  Cart
  ↓
-createOrder()
+ createOrder()
  ↓
-orderId
+ orderId
  ↓
-proceedToPayment(orderId)
+ proceedToPayment(orderId)
  ↓
-paymentInfo
+ paymentInfo
  ↓
-showOrderSummary(paymentInfo)
+ showOrderSummary(paymentInfo)
  ↓
-summary
+ summary
  ↓
-updateWallet(summary)
+ updateWallet(summary)
  ↓
-walletInfo
-               */
+ walletInfo     */
 
 const cart = ["shoes", "jeans pants", "westen dress", "co-ords sets"];
 
@@ -42,7 +41,6 @@ createOrder(cart)
 .catch(function(err){
      console.log(err.message)
 });
-
 
 
 function createOrder (cart){
